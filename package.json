@@ -1,0 +1,21 @@
+{
+  "name": "coursework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node serverE",
+    "dev": "node --watch --env-file=.env serverE"
+  },
+  "author": "",
+  "license": "MIT",
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "express": "^5.2.1",
+    "react-router-dom": "^7.18.1"
+  }
+}
